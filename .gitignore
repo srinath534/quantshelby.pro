@@ -1,0 +1,15 @@
+pendrive_env/
+venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+*.dll
+*.so
+*.dylib
+*.db
+*.sqlite
+*.sqlite3
+.DS_Store
+.streamlit/secrets.toml
